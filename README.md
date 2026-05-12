@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I\m Yana
 
-<!--
-**BolshYana/BolshYana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am learning Python, Git, and GitHub step by step.
+Right now I am building small practice projects and learning how issues, branches, and pull requests work.
 
-Here are some ideas to get you started:
+## Current focus
+- Python basics
+- Git and GitHub workflow
+- Small beginner-friendly projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current repository
+- [hello-world-python](https://github.com/BolshYana/hello-world-python) - my first Python and GitHub practice project.
+
+## Goal
+I want to keep learning by building small honest projects and gradually taking part in open source.
